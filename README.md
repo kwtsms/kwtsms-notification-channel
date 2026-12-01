@@ -71,7 +71,7 @@ KWTSMS_TEST_MODE=false
 
 To get started, you need a kwtSMS account:
 
-1. Sign up at [kwtsms.com](https://www.kwtsms.com)
+1. Sign up at [kwtsms.com](https://www.kwtsms.com/cportal/signup/?utm_source=notification-channel&utm_medium=readme&utm_campaign=integrations)
 2. Obtain your API username and password from the dashboard
 3. Register a Sender ID (or use the default `KWT-SMS`)
 4. Add the credentials to your `.env` file as shown above

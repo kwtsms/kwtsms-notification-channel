@@ -20,7 +20,7 @@ class KwtSmsServiceProvider extends ServiceProvider
                 config('kwtsms.password', ''),            // password
                 config('kwtsms.sender', 'KWT-SMS'),       // sender_id
                 (bool) config('kwtsms.test_mode', false), // test_mode
-                'kwtsms.log',                             // log_file (library default, unchanged)
+                '',                                       // log_file: off, a relative path lands in public/
                 self::userAgentToken(),                   // app_name
             );
         });

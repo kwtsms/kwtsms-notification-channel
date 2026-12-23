@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+## 1.1.1 - 2026-12-23
+
+### Changed
+
+- The channel writes no `kwtsms.log` file. After the update, delete `public/kwtsms.log` and any `kwtsms.log` in the project root.
+
 ## 1.1.0 - 2026-11-06
 
 ### Added
